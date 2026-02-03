@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مَحَلّ البسبوسة الذهبية - أشهى الحلويات الشرقية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-cookie-bite"></i>
+                    <span>البسبوسة الذهبية</span>
+                </a>
+                
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#home" class="nav-link">الرئيسية</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">عن المحل</a></li>
+                    <li class="nav-item"><a href="#products" class="nav-link">منتجاتنا</a></li>
+                    <li class="nav-item"><a href="#categories" class="nav-link">الأقسام</a></li>
+                    <li class="nav-item"><a href="#offers" class="nav-link">العروض</a></li>
+                    <li class="nav-item"><a href="#testimonials" class="nav-link">آراء العملاء</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">اتصل بنا</a></li>
+                </ul>
+                
+                <div class="nav-icons">
+                    <a href="#" class="cart-icon" id="cartIcon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <div class="hamburger" id="hamburger">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- سلة التسوق -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> سلة المشتريات</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- سيتم إضافة المنتجات هنا ديناميكياً -->
+            <p class="empty-cart-message">سلة المشتريات فارغة</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>المجموع:</span>
+                <span class="total-price">0.00</span> <span>ج.م</span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">إتمام الشراء</button>
+        </div>
+    </div>
+
+    <!-- القسم الرئيسي -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">أطيب البسبوسة والحلويات الشرقية</h1>
+                <p class="hero-subtitle">بأجود المكونات وأحدث التقنيات، نقدم لكم أشهى الحلويات التي تذوب في الفم</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">اطلب الآن</a>
+                    <a href="#about" class="btn btn-secondary">تعرف علينا</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-frame">
+                    <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="بسبوسة شهية">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم عن المحل -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">عن محلنا</h2>
+                <p class="section-subtitle">تاريخ طويل من صناعة الحلويات الشرقية الأصيلة</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="محل حلويات">
+                </div>
+                <div class="about-text">
+                    <h3>أكثر من 30 عاماً من الخبرة</h3>
+                    <p>تأسس محل البسبوسة الذهبية عام 1990، ومنذ ذلك الحين ونحن نعمل على تقديم أطيب الحلويات الشرقية بأجود المكونات الطبيعية وبدون أي إضافات صناعية.</p>
+                    
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-award"></i>
+                            <h4>جودة عالية</h4>
+                            <p>نستخدم أجود أنواع المكونات المحلية والمستوردة</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-leaf"></i>
+                            <h4>طبيعية 100%</h4>
+                            <p>بدون ألوان صناعية أو مواد حافظة ضارة</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-truck"></i>
+                            <h4>توصيل سريع</h4>
+                            <p>نوصل طلباتكم خلال ساعة في نطاق المدينة</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <h4>صنع بحب</h4>
+                            <p>كل قطعة حلويات نصنعها بكل حب واهتمام</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المنتجات -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">منتجاتنا الشهية</h2>
+                <p class="section-subtitle">اختر من بين تشكيلتنا الواسعة من الحلويات الشرقية</p>
+            </div>
+            
+            <div class="products-filter">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="basbousa">بسبوسة</button>
+                <button class="filter-btn" data-filter="kunafa">كنافة</button>
+                <button class="filter-btn" data-filter="baklava">بقلاوة</button>
+                <button class="filter-btn" data-filter="western">حلويات غربية</button>
+                <button class="filter-btn" data-filter="seasonal">موسمية</button>
+            </div>
+            
+            <div class="products-grid" id="productsGrid">
+                <!-- سيتم ملء المنتجات ديناميكياً باستخدام JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الأقسام -->
+    <section class="categories-section" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">أقسام المحل</h2>
+                <p class="section-subtitle">اكتشف مجموعتنا المميزة من الحلويات</p>
+            </div>
+            
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>بسبوسة تقليدية</h3>
+                    <p>بسبوسة مصنوعة حسب الوصفة التقليدية المصرية الأصيلة</p>
+                    <a href="#products" class="category-link">عرض المنتجات <i class="fas fa-arrow-left"></i></a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-cheese"></i>
+                    </div>
+                    <h3>كنافة متنوعة</h3>
+                    <p>كنافة نابلسية وعادية وبلح الشام وجميع أنواع الكنافة</p>
+                    <a href="#products" class="category-link">عرض المنتجات <i class="fas fa-arrow-left"></i></a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-pie-chart"></i>
+                    </div>
+                    <h3>بقلاوة</h3>
+                    <p>بقلاوة تركية وشامية بمختلف الأحجام والحشوات</p>
+                    <a href="#products" class="category-link">عرض المنتجات <i class="fas fa-arrow-left"></i></a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <h3>حلويات غربية</h3>
+                    <p>تشكيلة من الكيك والتورتات والباتيسيري الفرنسي</p>
+                    <a href="#products" class="category-link">عرض المنتجات <i class="fas fa-arrow-left"></i></a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-cookie"></i>
+                    </div>
+                    <h3>حلويات جافة</h3>
+                    <p>غريبة وملبن وبيتي فور وبرازق وبسكويت منزلي</p>
+                    <a href="#products" class="category-link">عرض المنتجات <i class="fas fa-arrow-left"></i></a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-glass-whiskey"></i>
+                    </div>
+                    <h3>مشروبات</h3>
+                    <p>قهوة عربية وتركية وشاي أعشاب ومشروبات باردة</p>
+                    <a href="#products" class="category-link">عرض المنتجات <i class="fas fa-arrow-left"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم العروض -->
+    <section class="offers-section" id="offers">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">عروض خاصة</h2>
+                <p class="section-subtitle">استفد من عروضنا المميزة على الحلويات</p>
+            </div>
+            
+            <div class="offers-slider">
+                <div class="offer-slide active">
+                    <div class="offer-content">
+                        <span class="offer-badge">عرض محدود</span>
+                        <h3>خصم 20% على كل أنواع البسبوسة</h3>
+                        <p>فقط خلال شهر رمضان المبارك</p>
+                        <a href="#products" class="btn btn-primary">اطلب الآن</a>
+                    </div>
+                    <div class="offer-image">
+                        <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="عرض البسبوسة">
+                    </div>
+                </div>
+                
+                <div class="offer-slide">
+                    <div class="offer-content">
+                        <span class="offer-badge">عرض العائلة</span>
+                        <h3>كنافة عائلية كبيرة بسعر خاص</h3>
+                        <p>كنافة نابلسية بحجم عائلي مع قطر ومكسرات</p>
+                        <a href="#products" class="btn btn-primary">اطلب الآن</a>
+                    </div>
+                    <div class="offer-image">
+                        <img src="https://images.unsplash.com/photo-1630776623935-4dbb2c4c4bb5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="عرض الكنافة">
+                    </div>
+                </div>
+                
+                <div class="offer-slide">
+                    <div class="offer-content">
+                        <span class="offer-badge">عرض التوفير</span>
+                        <h3>اشتري 2 كيلو حلويات واحصل على كيلو مجاناً</h3>
+                        <p>على جميع أنواع الحلويات الجافة</p>
+                        <a href="#products" class="btn btn-primary">اطلب الآن</a>
+                    </div>
+                    <div class="offer-image">
+                        <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="عرض الحلويات الجافة">
+                    </div>
+                </div>
+                
+                <div class="slider-controls">
+                    <button class="slider-prev"><i class="fas fa-chevron-right"></i></button>
+                    <div class="slider-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                    </div>
+                    <button class="slider-next"><i class="fas fa-chevron-left"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم آراء العملاء -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">آراء عملائنا</h2>
+                <p class="section-subtitle">ما يقوله عملاؤنا عن منتجاتنا وخدماتنا</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="سهام">
+                        <div class="testimonial-info">
+                            <h4>سهام أحمد</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"أفضل بسبوسة جربتها في حياتي! الطعم الأصلي والجودة لا تضاهى. أنصح الجميع بتجربة محل البسبوسة الذهبية."</p>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="محمد">
+                        <div class="testimonial-info">
+                            <h4>محمد علي</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"كنافتهم رائعة ونظيفة ومصنوعة بمهارة. التوصيل سريع والخدمة ممتازة. أصبحت وجهتي المفضلة للحلويات."</p>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://randomuser.me/api/portraits/women/67.jpg" alt="فاطمة">
+                        <div class="testimonial-info">
+                            <h4>فاطمة حسين</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"اشتريت منهم بسبوسة وكنافة لحفل زفاف ابنتي، وكان الجميع معجب بالطعم والشكل. شكراً على الجودة المتميزة."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الاتصال -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">اتصل بنا</h2>
+                <p class="section-subtitle">نرحب بتواصلكم معنا لأي استفسارات أو طلبات</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>العنوان</h4>
+                        <p>شارع الحلويات، منطقة وسط البلد، القاهرة</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <h4>هاتف المحل</h4>
+                        <p>+20 123 456 7890</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <h4>ساعات العمل</h4>
+                        <p>كل يوم من 9 صباحاً حتى 11 مساءً</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <h4>البريد الإلكتروني</h4>
+                        <p>info@albosbosa.com</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="الاسم الكامل" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="رقم الهاتف">
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="رسالتك..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">إرسال الرسالة</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <h4>خريطة موقع المحل</h4>
+                    <p>شارع الحلويات، منطقة وسط البلد، القاهرة، مصر</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="#" class="footer-logo">
+                        <i class="fas fa-cookie-bite"></i>
+                        <span>البسبوسة الذهبية</span>
+                    </a>
+                    <p class="footer-about">محل البسبوسة الذهبية يقدم أشهى الحلويات الشرقية والغربية بأجود المكونات الطبيعية وأفضل الأسعار.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#about">عن المحل</a></li>
+                        <li><a href="#products">المنتجات</a></li>
+                        <li><a href="#categories">الأقسام</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>منتجاتنا</h4>
+                    <ul>
+                        <li><a href="#products">بسبوسة</a></li>
+                        <li><a href="#products">كنافة</a></li>
+                        <li><a href="#products">بقلاوة</a></li>
+                        <li><a href="#products">حلويات غربية</a></li>
+                        <li><a href="#products">حلويات جافة</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>النشرة البريدية</h4>
+                    <p>اشترك في نشرتنا البريدية لتصلك أحدث العروض والأخبار</p>
+                    <form id="newsletterForm">
+                        <div class="newsletter-input">
+                            <input type="email" placeholder="بريدك الإلكتروني" required>
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 محل البسبوسة الذهبية. جميع الحقوق محفوظة.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fas fa-money-bill-wave"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- زر العودة للأعلى -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
