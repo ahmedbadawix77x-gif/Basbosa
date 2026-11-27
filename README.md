@@ -1,6 +1,6 @@
 # Basbosa Sweets Website
 
-**A bilingual-feeling, Arabic-first (RTL) storefront for a traditional sweets shop, "The Golden Basbosa", with a product catalog, filters, a persistent shopping cart and an offers slider.**
+**An Arabic-first (RTL) storefront for a traditional sweets shop, "The Golden Basbosa", with a product catalog, filters, a persistent shopping cart and an offers slider.**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
@@ -13,13 +13,17 @@
 - Contact form with email validation and on-screen notifications.
 - Scroll-to-top button and responsive design for phones and desktops.
 
+## Live demo
+
+[ahmedbadawix77x-gif.github.io/Basbosa](https://ahmedbadawix77x-gif.github.io/Basbosa/)
+
 ## Run it
 
 No build step. Open `index.html` in a browser, or serve the folder:
 
 ```bash
-git clone https://github.com/ahmedbadawix77x-gif/Basbosa-Sweets-Website.git
-cd Basbosa-Sweets-Website
+git clone https://github.com/ahmedbadawix77x-gif/Basbosa.git
+cd Basbosa
 python -m http.server 8000     # then open http://localhost:8000
 ```
 
