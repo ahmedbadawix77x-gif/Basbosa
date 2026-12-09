@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 96" role="img" aria-label="البسبوسة الذهبية — حلويات شرقية">
+  <g transform="translate(306,14)" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 23h50" stroke-width="4.2"/>
+    <path d="M9 26c0 13 10 19.5 23 19.5S55 39 55 26" stroke-width="4.4"/>
+    <path d="M17 30l15 12M47 30L32 42M32 30L17 42M32 30l15 12" stroke-width="2.1" opacity=".9"/>
+  </g>
+  <circle cx="338" cy="68.5" r="3.6" fill="#e3b45c"/>
+  <text x="288" y="47" text-anchor="end" font-family="'Reem Kufi','Amiri',serif" font-size="30" font-weight="600" fill="#ffffff">البسبوسة الذهبية</text>
+  <text x="288" y="71" text-anchor="end" font-family="Cairo,sans-serif" font-size="11.5" letter-spacing="1.4" fill="#e3b45c">حلويات شرقية · من 1998</text>
+</svg>

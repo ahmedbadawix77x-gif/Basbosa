@@ -64,12 +64,8 @@ p{margin:0 0 1rem}
 .site-header{position:sticky;top:0;z-index:60;background:rgba(252,248,241,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:76px}
 .brand{display:flex;align-items:center;gap:.7rem}
-.brand__mark{
-  width:46px;height:46px;border-radius:14px;flex:0 0 auto;
-  background:linear-gradient(140deg,var(--gold-lt),var(--gold-dk));
-  display:grid;place-items:center;color:#fff;font-family:var(--display);font-size:1.5rem;font-weight:700;
-  box-shadow:inset 0 -2px 6px rgba(0,0,0,.18);
-}
+.brand__mark{width:46px;height:46px;flex:0 0 auto;display:block}
+.brand__text strong{font-family:'Reem Kufi',var(--display);letter-spacing:.3px}
 .brand__text strong{display:block;font-size:1.12rem;letter-spacing:.2px}
 .brand__text small{display:block;color:var(--muted);font-size:.76rem;line-height:1.2}
 .nav{display:flex;align-items:center;gap:.25rem}
@@ -224,7 +220,7 @@ p{margin:0 0 1rem}
 .site-footer p{font-size:.9rem;color:#c8b69c}
 .footer-links{display:grid;gap:.5rem;font-size:.9rem}
 .footer-brand{display:flex;align-items:center;gap:.7rem;margin-bottom:.9rem}
-.footer-brand .brand__mark{width:42px;height:42px;font-size:1.3rem}
+.footer-brand .brand__mark{width:42px;height:42px}
 .footer-brand strong{color:#fff;font-size:1.05rem}
 .footer-contact{display:grid;gap:.55rem;font-size:.9rem}
 .footer-contact svg{width:18px;height:18px;flex:0 0 auto;margin-top:.28rem}
