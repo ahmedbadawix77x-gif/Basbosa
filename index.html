@@ -13,13 +13,44 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="images/favicon-180.png">
-<script>document.documentElement.className+=" js";</script>
+<script>
+document.documentElement.className+=" js";
+(function(){try{
+  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  if(sessionStorage.getItem("bas-intro"))return;
+  var d=document.documentElement;
+  d.className+=" intro-on";
+  setTimeout(function(){
+    d.className=d.className.replace(" intro-on","");
+    try{sessionStorage.setItem("bas-intro","1");}catch(e){}
+  },1450);
+}catch(e){}})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Amiri:wght@400;700&family=Reem+Kufi:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body data-page="home">
+<div class="intro" aria-hidden="true">
+  <svg class="intro__svg" viewBox="0 0 200 170" fill="none" role="presentation">
+    <defs><clipPath id="trayClip"><path d="M30 72 L170 72 L188 146 L12 146 Z"/></clipPath></defs>
+    <ellipse class="intro__glow" cx="100" cy="112" rx="86" ry="40"/>
+    <path class="intro__tray" pathLength="1" d="M22 66 L178 66 L196 150 L4 150 Z"/>
+    <path class="intro__rim" pathLength="1" d="M30 72 L170 72 L188 146 L12 146 Z"/>
+    <g class="intro__score" clip-path="url(#trayClip)">
+      <path pathLength="1" d="M-50 -20 L150 180"/>
+      <path pathLength="1" d="M-20 -20 L180 180"/>
+      <path pathLength="1" d="M10 -20 L210 180"/>
+      <path pathLength="1" d="M185 -20 L-15 180"/>
+      <path pathLength="1" d="M215 -20 L15 180"/>
+      <path pathLength="1" d="M245 -20 L45 180"/>
+    </g>
+    <circle class="intro__ring" cx="100" cy="108" r="6"/>
+    <circle class="intro__pist" cx="100" cy="60" r="7.5"/>
+  </svg>
+  <p class="intro__name">البسبوسة الذهبية</p>
+</div>
 <div class="topbar">
   <div class="wrap">
     <span><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.6V6h-2v7.4l5 3 1-1.7-4-2.1z"/></svg> مفتوح 9 ص — 12 م — طلبات المناسبات قبلها بيوم</span>
